@@ -224,10 +224,11 @@ La tinción nos ha permitido encontrar las estructuras con mayor facilidad, así
 
 - **Archivo previsto:** `../assets/P03/02_proceso_tincion.jpg`
 - **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.
-- **Pie de foto:** [Describe la aplicación del colorante y la preparación del portaobjetos.]
-- **Medida de seguridad o calidad que demuestra:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** Se aplica una pequeña gota de colorante junto con la muestra.
+- **Medida de seguridad o calidad que demuestra:** Se procura no manchar la mesa o cualquier equipo utilizado a parte de la pipeta con azul de metileno.
+- **Autoría:** Compartida con pareja.
+- **Imagen del alumnado:** <img width="501" height="399" alt="image" src="https://github.com/user-attachments/assets/83b9064d-a8af-464c-97e4-b5e2cdb58b5c" />
+
 
 ### Imagen 3 — Campo microscópico teñido sin centrifugación
 
