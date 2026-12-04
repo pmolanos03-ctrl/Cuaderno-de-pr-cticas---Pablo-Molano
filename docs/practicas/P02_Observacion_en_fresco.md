@@ -202,8 +202,9 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 
 - **Archivo previsto:** `../assets/P02/03_centrifugacion.jpg`
 - **Texto alternativo:** Tubos cerrados y equilibrados en la centrífuga durante la preparación concentrada autorizada.
-- **Pie de foto:** [Indica el equipo y los parámetros validados por el centro; fotografía solo si está permitido y sin datos identificativos.]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** La centrifugadora funcionaba correctamente y se encontraba en buen estado, por lo que se ha llevado a cabo la centrifugación con exito. Se han colocado los tubos de manera paralela para compensar la centrifugadora y evitar errores.
+- **Imagen del alumnado:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/aeabb6a3-8690-49d9-97f9-38ebb7c9138e" />
+
 
 ### Imagen 4 — Campo microscópico de la preparación concentrada
 
