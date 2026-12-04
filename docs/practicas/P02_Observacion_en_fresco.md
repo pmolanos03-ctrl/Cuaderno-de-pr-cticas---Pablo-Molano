@@ -186,7 +186,7 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 
 - **Archivo previsto:** `../assets/P02/01_preparacion_sin_concentracion.jpg`
 - **Texto alternativo:** Preparación húmeda directa de la muestra de agua estancada sobre el portaobjetos.
-- **Pie de foto:** [Describe el depósito de la gota y la colocación del cubreobjetos; indica el origen autorizado de la muestra.]
+- **Pie de foto:** Se toma la muestra del tubo haciendo uso de una pipeta Pasteur y se deposita en el portaobjetos una gota del agua.
 - **Imagen del alumnado:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/7949c8f7-1b20-45fb-af2f-91cc11d6209b" />
 
 
@@ -194,8 +194,9 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 
 - **Archivo previsto:** `../assets/P02/02_campo_sin_concentracion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación directa con un hallazgo señalado.
-- **Pie de foto:** [Describe el hallazgo y registra el aumento utilizado; evita una identificación no confirmada.]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** 
+- **Imagen del alumnado:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/d91819dc-c9be-4706-91d3-c656b32e5589" />
+
 
 ### Imagen 3 — Centrifugación de la muestra
 
