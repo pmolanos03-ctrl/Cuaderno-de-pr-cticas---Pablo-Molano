@@ -194,7 +194,7 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 
 - **Archivo previsto:** `../assets/P02/02_campo_sin_concentracion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación directa con un hallazgo señalado.
-- **Pie de foto:** 
+- **Pie de foto:** La microscopio solo se han identificado artefactos que podemos diferenciar como fibras vegetales.
 - **Imagen del alumnado:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/d91819dc-c9be-4706-91d3-c656b32e5589" />
 
 
