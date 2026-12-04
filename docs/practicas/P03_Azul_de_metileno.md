@@ -244,11 +244,12 @@ La tinción nos ha permitido encontrar las estructuras con mayor facilidad, así
 
 - **Archivo previsto:** `../assets/P03/04_proceso_centrifugacion.jpg`
 - **Texto alternativo:** Tubo y centrífuga durante la preparación concentrada.
-- **Pie de foto:** [Indica el equipo y los parámetros validados por el centro; fotografía solo si está permitido y sin datos identificativos.]
-- **Control de seguridad o calidad visible:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Modalidad no realizada:** [Escribe «No aplica» y explica el motivo, si no se realizó centrifugación.]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** Centrifugadora en buen estado y preparada para su uso.
+- **Control de seguridad o calidad visible:** Colocación de los tubos de forma paralela para compensar la centrifugación.
+- **Autoría:** Compartida con pareja.
+- **Modalidad no realizada:** No aplica.
+- **Imagen del alumnado:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/a049d7fe-1ffb-423d-80a8-4f93de58c015" />
+
 
 ### Imagen 5 — Campo microscópico teñido con centrifugación
 
