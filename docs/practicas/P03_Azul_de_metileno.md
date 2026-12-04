@@ -214,10 +214,11 @@ La tinción nos ha permitido encontrar las estructuras con mayor facilidad, así
 
 - **Archivo previsto:** `../assets/P03/01_preparacion_colorante.jpg`
 - **Texto alternativo:** Preparación autorizada de la solución de azul de metileno.
-- **Pie de foto:** [Describe la pesada y preparación de la solución; registra la concentración final indicada en la etiqueta.]
-- **Control de seguridad o calidad visible:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica o escribe «No aplica» si no preparaste la solución.]
+- **Pie de foto:** Se ha preparado una pequeña cantidad de azul de metileno en un anaclín para obtener un poco con una pipeta Pasteur y dispensar una gota en el porta objetos sobre la muestra.
+- **Control de seguridad o calidad visible:** Control del colorante correcto según las indicaciones del fabricante.
+- **Autoría:** Compartida con pareja.
+- **Imagen del alumnado:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/78ccbbe7-0e2c-4a4f-a735-b50e64905c02" />
+
 
 ### Imagen 2 — Proceso de tinción
 
