@@ -218,8 +218,9 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 
 - **Archivo previsto:** `../assets/P02/05_limpieza_y_residuos.jpg`
 - **Texto alternativo:** Puesto de trabajo limpio y residuos de la práctica separados según la ruta del centro.
-- **Pie de foto:** [Describe la limpieza realizada y la ruta de eliminación aplicada; no fotografíes datos personales.]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** Se ha desechado el portaobjetos y el cubreobjetos al contenedor amarillo ya que pueden suponer un riesgo punzante o cortante. Posteriormente se ha desinfectado la mesa con alcohol y papel absorbente y hemos desechado los guantes a la papelera, tratándolos como un residuo asimilable a urbano.
+- **Imagen del alumnado:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/7be8eaab-9a2c-4126-91e6-cec5fe361b63" />
+
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
@@ -273,7 +274,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Interpretación | Se ha usado el microscopio correctamente y se ha verificado que el agua no contenía ningún microorganismo vivo. |
 | Incidencias y acciones correctoras | Recogida de muestra inadecuada para la práctica. Se ha continuado con el procedimiento de todas formas. |
 | Ruta de residuos aplicada | Los portaobjetos de han desechado en el cubo amarillo de objetos punzantes o cortantes y el agua se ha desechado en el fregadero, ya que no supone un alto riesgo. |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
 
 ---
 
