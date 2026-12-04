@@ -234,10 +234,11 @@ La tinción nos ha permitido encontrar las estructuras con mayor facilidad, así
 
 - **Archivo previsto:** `../assets/P03/03_campo_tenido_sin_centrifugacion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación teñida sin centrifugación.
-- **Pie de foto:** [Describe el campo y registra el aumento utilizado.]
-- **Rasgo observado y limitación:** [Completa; evita identificar organismos sin evidencia suficiente]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** Se han utilizado todos los aumentos a excepción del 100x con aceite de inmersión.
+- **Rasgo observado y limitación:** Solo se observan artefactos en la muestra. Debido a la falta de centrifugación, las estructuras se ven más juntas.
+- **Autoría:** Compartida con pareja.
+- **Imagen del alumnado:** <img width="921" height="2048" alt="image" src="https://github.com/user-attachments/assets/aa81bd0c-bb8c-47e4-a2c1-28002019e24a" />
+
 
 ### Imagen 4 — Proceso de centrifugación
 
