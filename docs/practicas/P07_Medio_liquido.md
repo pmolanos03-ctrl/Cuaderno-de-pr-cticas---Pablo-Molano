@@ -148,9 +148,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Copia la dosis del BHI y su fuente; calcula la masa para 50 mL, registra la masa pesada y comprueba 6 × 8 = 48 mL y el margen de 2 mL] |
+| Cálculos (si procede) | La masa de pesada y la masa calculada para 50 ml coinciden. Serían de 1,85 g |
 | Configuración de equipos (si procede) |Se utilizará una balanza portátil y para la dispensación del BHI deshidratado se utilizará una cuchara-espátula. El autoclave utilizado será de la marca Presoclave III Plus y se lo pondremos a una temperatura de 121 º C a 15 min. |
-| Características del producto o resultado final | [Indica número de tubos, volumen dispensado por tubo, aspecto del BHI, integridad y etiquetas; sobrante/pérdidas observados, origen de la evidencia y estado de los controles] |
+| Características del producto o resultado final | Se rellenan 3 tubos por persona y se utiliza un volumen de 16 ml para cada tubo. El BHI se encuentra en buen estado, no está caducado y se utilización cuidado para no derramar nada.  |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
