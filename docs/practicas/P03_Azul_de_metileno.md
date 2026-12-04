@@ -255,11 +255,12 @@ La tinción nos ha permitido encontrar las estructuras con mayor facilidad, así
 
 - **Archivo previsto:** `../assets/P03/05_campo_tenido_con_centrifugacion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación teñida tras centrifugación.
-- **Pie de foto:** [Describe el campo, identifica la fracción observada y registra el aumento.]
-- **Rasgo observado y limitación:** [Completa; no infieras movilidad ni viabilidad tras la concentración.]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Modalidad no realizada:** [Escribe «No aplica» y explica el motivo, si no se realizó esta preparación.]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** La foto se ha hecho en un aumento de 40x y se puede observar la tinción de las estructuras microscópicas de la muestra.
+- **Rasgo observado y limitación:** Las estructuras se ven más dispersas por la centrifugación, lo que facilita su observación y distinción.
+- **Autoría:** Compartida con pareja
+- **Modalidad no realizada:** No aplica
+- **Imagen del alumnado:** <img width="921" height="2048" alt="image" src="https://github.com/user-attachments/assets/aea3889f-1c67-40fa-86be-2cba62924e2f" />
+
 
 ## 12. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -316,7 +317,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Interpretación | La tinción nos permite diferenciar mejor las estructuras debido al contraste que produce. |
 | Incidencias y acciones correctoras | No se ha producido ninguna incidencia. |
 | Ruta de residuos aplicada | Se ha desechado el portaobjetos en el contenedor amarillo y las pipetas y el papel se han desechado en la papelera. |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
 
 ## Referencia técnica
 
