@@ -210,8 +210,9 @@ Añade las imágenes propias después de realizar la práctica y en el orden cro
 
 - **Archivo previsto:** `../assets/P02/04_campo_concentrado.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación obtenida tras centrifugación con un hallazgo señalado.
-- **Pie de foto:** [Describe el hallazgo y registra el aumento; indica que procede de la preparación concentrada.]
-- **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+- **Pie de foto:** Se pueden observar las estructuras con mayor facilidad en 40x. Aún así solo se observan artefactos de fibras vegetales en la preparación.
+- **Imagen del alumnado:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/0c9596fd-21ab-48f6-aa5d-67644af47153" />
+
 
 ### Imagen 5 — Limpieza del puesto y eliminación de residuos
 
