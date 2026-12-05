@@ -96,13 +96,13 @@ La tinción de Gram comprende colorante primario, mordiente, decoloración, cont
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real con colonia autorizada / alternativa docente; describe cuál]
-- **Código de cepa y colonia asignada:** [Registra el código docente, medio/origen conocido y fecha de lectura; no inventes datos]
+- **Nombre y apellidos:** Pablo Molano Sánchez
+- **Fecha real de realización:** 25/11/2026
+- **Grupo:** 2º LCB
+- **Pareja de trabajo, si procede:** Trabajo individual.
+- **Rol o tarea principal que realizaste:** Tinción y observación de mi propia muestra.
+- **Modalidad realmente realizada:** Colonia autorizada: Bacilo
+- **Código de cepa y colonia asignada:** No aplica.
 - **Kit de Gram utilizado:** [Fabricante o referencia, lote y caducidad disponibles]
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
@@ -113,13 +113,13 @@ Enumera los materiales y equipos previstos para teñir colonias autorizadas. Inc
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Portaobjetos, asa, pipeta Pasteur, papel de filtro, puente, frasco lavador, cubeta u otro] |
-| Equipos | [Microscopio y objetivo; mechero Bunsen solo si está autorizado] |
-| Reactivos/materiales | [Colonia y código docente, suero fisiológico estéril, agua destilada, kit y reactivos concretos, EPI, recipiente de residuos] |
+| Instrumental | Portaobjetos, asa, pipeta Pasteur, papel de filtro, puente, frasco lavador, cubeta |
+| Equipos | Microscopio con objetivos 4x, 10x, 40x y 100x con aceite de inmersión y mechero Bunsen |
+| Reactivos/materiales | Colonia: grupo Bacilo, Kit de tinción: suero fisiológico estéril, agua destilada y kit vigente con cristal violeta, Lugol, decolorante y safranina , EPI: Bata y guantes, recipiente de residuos: bidón para restos de tinción y papelera. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| Restos de la mezcla de la tinción en la cubeta.| Específico. |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -129,9 +129,9 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [No previstos para la tinción; escribe «No aplica» salvo que las condiciones autorizadas requieran alguno] |
-| Configuración de equipos (si procede) | [Microscopio, objetivos usados, aceite de inmersión si procede y ajustes relevantes] |
-| Características del producto o resultado final | [Código de cepa/colonia, aspecto del frotis, secuencia y tiempos aplicados, controles, reacción tintorial, morfología y limitaciones] |
+| Cálculos (si procede) | No aplica |
+| Configuración de equipos (si procede) | Microscopio óptico de campo claro. Se utilizarán todos los objetivos del microscopio hasta el 100x con aceite de inmersión.|
+| Características del producto o resultado final | Se mezcla la muestra obtenida con suero fisiológico en el portaobjetos y se deja secar. Posteriormente se procede a la tinción. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
