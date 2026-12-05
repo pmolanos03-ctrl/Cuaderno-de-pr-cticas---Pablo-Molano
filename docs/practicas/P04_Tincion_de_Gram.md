@@ -143,8 +143,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Colonia didáctica asignada para la tinción de Gram](../assets/P04/colonia_didactica_asignada_01.jpg)
 
-**Pie de foto técnico:** [Describe la colonia y añade su código docente, sin datos sensibles.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja / material docente autorizado]
+**Pie de foto técnico:** Al resembrar la placa había algo de líquido, por lo que el bacilo se ha extendido por toda el medio en lugar de por la estría realizada. <br>
+**Autoría y procedencia:** Compartida con el grupo.
 
 ### Imagen 2 — Preparación del frotis
 
@@ -152,8 +152,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Preparación del frotis a partir de la colonia didáctica](../assets/P04/preparacion_frotis_desde_colonia_02.jpg)
 
-**Pie de foto técnico:** [Describe la preparación real del frotis y el paso de fijación aplicado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Se mezcla el suero fisiológico con la muestra obtenida mediante un asa de siembra anteriormente esterilizada en el mechero Bumsen. Se realizan movimientos circulares con el asa para que no queden grumos en la mezcla.<br>
+**Autoría y procedencia:** Propia
 
 ### Imagen 3 — Aplicación de colorantes y mordiente
 
@@ -161,8 +161,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_colorante_y_lugol_03.jpg)
 
-**Pie de foto técnico:** [Describe la fase de tinción que realmente se observa.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** En las primeras fases se utiliza el cristal violeta durante 1 min y posteriormente se aplica el lugol durante 1 min. Se enjuaga con agua destilada después de cada paso.<br>
+**Autoría y procedencia:** Compartida con pareja
 
 ### Imagen 4 — Decoloración y contraste
 
@@ -170,8 +170,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Decoloración y aplicación del colorante de contraste en la tinción de Gram](../assets/P04/decoloracion_y_safranina_04.jpg)
 
-**Pie de foto técnico:** [Describe la decoloración y/o el contraste sin anticipar el resultado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Se aplica el decolorante durante 20-30 segundos y se enjuaga para posteriormente aplicar la safranina durante 1 min.<br>
+**Autoría y procedencia:** Compartida con pareja.
 
 ### Imagen 5 — Campo microscópico de la preparación teñida a 40x
 
@@ -179,8 +179,8 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Campo microscópico de la preparación teñida a 40x](../assets/P04/campo_microscopico_40x_05.jpg)
 
-**Pie de foto técnico:** [Describe el campo y registra el objetivo y el aumento observado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Se observan los bacilos en cadena pero muy agrupados.<br>
+**Autoría y procedencia:** Propia.
 
 ### Imagen 6 — Campo microscópico de la preparación teñida a 100x
 
@@ -188,26 +188,28 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 
 ![Campo microscópico de la preparación teñida a 100x](../assets/P04/campo_microscopico_100x_06.jpg)
 
-**Pie de foto técnico:** [Describe el campo y registra el objetivo, el aumento y si utilizaste aceite de inmersión.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Los bacilos se ven más claramente gracias al aceite de inmersión y al aumento del objetivo.<br>
+**Autoría y procedencia:** Propia.
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| Error en la resiembra en el medio de la placa | Existencia de líquido | Se ha recogido igualmente una pequeña muestra con el asa de siembra. | No afectó al resultado. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la morfología, disposición y reacción tintorial observadas. Explica si los controles permiten aceptar la práctica, qué efecto tendría una sobredecoloración o una decoloración insuficiente y por qué el resultado no equivale a una identificación definitiva de especie.
 
-[Escribe aquí tu interpretación técnica.]
+Se observaron bacilos en cadenas y teñidos de azul oscuro o violeta, lo que indica una reacción compatible con bacterias Gram positivas.
+Los controles permiten aceptar la práctica si muestran los resultados esperados. Una sobredecoloración podría hacer que las Gram positivas aparecieran rosas, mientras que una decoloración insuficiente haría que las Gram negativas apareciesen violetas.
+El resultado no identifica una especie concreta, ya que distinta bacterias pueden comparti estas características.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente en qué medida el procedimiento aplicado y el resultado obtenido permitieron alcanzar el objetivo de realizar una tinción de Gram interpretable. Apoya la valoración en tus evidencias e indica una limitación relevante.
 
-[Escribe aquí tu conclusión.]
+El procedimiento permitió obtener una tinción de Gram interpretable, ya que se observaron bacilos en cadena de color azul oscuro, compatibles con bacterias Gram positivas.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -215,33 +217,33 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento:** ¿Qué paso de la secuencia de Gram consideras más determinante para no alterar la reacción tintorial y cómo verificaste que se controló adecuadamente?
 
-   [Respuesta del alumnado]
+   El paso más determinante es la decoloración con alcohol, ya que un tiempo excesivo o insuficiente puede alterar el resultado. Se comprobó observando que las bacterias quedaron teñidas de violeta, lo que indica que son Gram positivas.
 
 **2. Interpretación — Sobre la edad del cultivo:** ¿De qué manera la edad o el estado fisiológico de la colonia empleada puede modificar la respuesta tintorial esperada en bacterias Gram positivas?
 
-   [Respuesta del alumnado]
+   Las colonias envejecidas o en mal estado fisiológico pueden presentar una pared celular deteriorada, haciendo que algunas bacterias Gram positivas pierden el cristal violeta y aparezcan rosadas, dando resultado a un Gram variable.
 
 **3. Conclusiones — Sobre el alcance diagnóstico:** Más allá de orientar el grupo tintorial y la morfología, ¿qué información crítica sobre la cepa no puede obtenerse mediante esta técnica y qué pruebas posteriores requeriría?
 
-   [Respuesta del alumnado]
+   La tinción de Gram no permite identificar la especie, conocer su capacidad patógena ni determinar su sensibilidad a los antibióticos. Para ello se necesitaría pruebas bioquímicas, técnicas moleculares y un antibiograma.
 
 **4. Aprendizaje y transferencia — Sobre otras técnicas:** De las habilidades desarrolladas al preparar el frotis y controlar tiempos críticos en Gram, ¿cuáles consideras directamente transferibles a otras tinciones diferenciales (como Ziehl-Neelsen)?
 
-   [Respuesta del alumnado]
+   Son transferibles la correcta preparación y fijación del frotis, la distribución uniforme de la muestra, el control preciso de los tiempos de tinción y decoloración y la observación microscópica para interpretar los resultados.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P04` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 25/11/2026 |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen del material o evidencia | [Completa] |
-| Kit, reactivos y lotes o referencias | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Individual|
+| Modalidad y origen del material o evidencia | Muestra obtenida de resiembra. |
+| Kit, reactivos y lotes o referencias | Cristal violeta, lugol, decolorante y safranina y agua destilada. |
+| Controles | Cristal violeta: 1 min. Lugol: 1 min, Decolorante: 20-25 sec y Safranina: 1 min. |
+| Resultado | Observación al microscopio utilizando objetivos del 4x al 100x, 100x con aceite de inmersión. |
+| Interpretación | Se observan Bacilos en cadena teñidos de violeta debido a que son Gram positivo. La tinción no especifica la especie de bacteria y su resistencia u otras propiedades. |
+| Incidencias y acciones correctoras | Error en la resiembra pero procedimiento igualmente válido. |
+| Ruta de residuos aplicada | Restos de mezcla de tinción en la cubeta desechado a bidón para residuos químicos. |
+| Estado de entrega | Entregado. |
