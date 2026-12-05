@@ -121,7 +121,7 @@ Esta alternativa resulta útil si se quiere reservar parte del liófilo seco par
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
+- **Nombre y apellidos:** Pablo Molano Sánchez
 - **Fecha real de realización:** [dd/mm/aaaa]
 - **Grupo:** [Indica tu grupo]
 - **Pareja o equipo, si procede:** [Indica los nombres o escribe “Trabajo individual”]
