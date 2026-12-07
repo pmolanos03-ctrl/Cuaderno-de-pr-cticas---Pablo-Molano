@@ -329,15 +329,15 @@ Las técnicas permiten comparar los distintos patrones de siembra, aunque los re
 
 **2. Interpretación.** Dado que los tubos A, B y C proceden de una misma colonia asignada, ¿cómo deberías interpretar una discrepancia evidente entre ellos (por ejemplo, ausencia total de crecimiento en la estría del tubo A frente a crecimiento abundante en la superficie inclinada del tubo C)?
 
-   [Respuesta]
+   La discrepancia podría deberse a errores durante la inoculación, diferencias en la cantidad de muestra transferida o problemas en las condiciones de incubación. No debería atribuirse directamente a diferencias entre microorganismos, ya que proceden de una misma colonia. Sería necesario revisar el procedimiento y los controles antes de sacar conclusiones.
 
 **3. Conclusiones — Evaluación de la destreza motriz y el control del instrumental.** A partir de tu desempeño real al manipular el asa y el hilo recto en los tres tubos, ¿qué evidencia física en el agar (ausencia de desgarros, canal único centrado y profundidad controlada sin tocar el fondo) te permite concluir que has dominado las tres trayectorias mecánicas de inoculación?
 
-   [Respuesta]
+   La ausencia de desgarros en el agar, la presencia de un canal único y centrado y una profundidad controlada sin tocar el fondo indican que las tres técnicas de inoculación se realizaron correctamente, demostrando un buen control del material y de los movimientos.
 
 **4. Aprendizaje y transferencia — Aplicación a medios bioquímicos diferenciales.** La técnica combinada de picadura y estría (tubo C) es la base de medios como el agar TSI o KIA. ¿Cómo te ayudará el dominio de esta doble trayectoria a evitar falsos positivos o lecturas erróneas cuando evalúes fermentaciones o producción de gases en el futuro?
 
-   [Respuesta]
+  Permitiría controlar correctamente la inoculación y en superficie, evitando alterar el agar. Así se podría interpretar mejor los cambios de color y las burbujas de gas, reduciendo errores al valorar las fermentaciones en medios como TSI Y KIA.
 
 ---
 
