@@ -258,28 +258,27 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 **Evidencia:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/863b409b-287e-4651-ab3e-c74c8210fbe6" />
 <br>
-**Pie de foto técnico:** [Describe por separado la picadura y la estría superficial.]<br>
+**Pie de foto técnico:** Se introduce el asa en hilo en el gel y se termina con un movimiento en zigzag sobre la superficie al retirarlo.<br>
 **Autoría y procedencia:** Compartida con el grupo
 
 ### Imagen 5 — Resultado tras incubación de la siembra en estría (tubo A)
 
 **Evidencia:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/7c81f44d-24ca-41c3-806f-0e537ceabe8b" />
 <br>
-**Pie de foto técnico:** [Describe el crecimiento observado en la superficie inclinada o indica que no se observa.]<br>
-**Qué demuestra y qué no permite concluir:** Compartida con el grupo.
+**Pie de foto técnico:** Se observa crecimiento en forma de zigzag en el tuboA.<br>
+**Qué demuestra y qué no permite concluir:** Es posible que no permita concluir la especie cultivada.
 
 ### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
 
 **Evidencia:** [Inserta aquí la fotografía autorizada del tubo B tras la incubación indicada.]<br>
-**Pie de foto técnico:** [Describe el crecimiento observado en la trayectoria de picadura o indica que no se observa.]<br>
-**Qué demuestra y qué no permite concluir:** [Escribe aquí]
+**Pie de foto técnico:** No se ha observado crecimiento <br>
+**Qué demuestra y qué no permite concluir:** No se observa crecimiento
 
 ### Imagen 7 — Resultado tras incubación de la siembra en picadura y estría (tubo C)
 
 **Evidencia:** [Inserta aquí la fotografía autorizada del tubo C tras la incubación indicada.]<br>
-**Pie de foto técnico:** [Describe por separado el crecimiento en profundidad y en la superficie inclinada, o indica que no se observa.]<br>
-**Qué demuestra y qué no permite concluir:** [Escribe aquí]
-
+**Pie de foto técnico:** No se observa crecimiento.<br>
+**Qué demuestra y qué no permite concluir:** No se observa crecimiento
 ---
 
 ## 11. Incidencias y acciones correctoras
@@ -288,7 +287,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+| No ha sido posible obtener crecimiento visible en B y C | Posible incubación incorrecta o mala técnica de siembra. | No se han adoptado acciones contra la incidencia. | No | No |
 
 ---
 
@@ -302,7 +301,9 @@ Redacta una interpretación breve y fundamentada:
 2. Indica qué controles, datos del medio y condiciones de lectura respaldan la descripción, o qué información falta.
 3. Explica qué conclusión no es posible extraer a partir de estas siembras por sí solas.
 
-[Escribe aquí]
+El tubo A presenta crecimiento en superficie, el B la presentaría en profundidad y el C en las dos.
+Para respaldar la descripción necesitaría comprobar el estado del medio, los controles utilizados, el tiempo y la temperatura de incubación.
+No es posible identificar con seguridad el microorganismo ni determinar su concentración únicamente a partir del patrón de crecimiento.
 
 > **Recordatorio.** No atribuyas movilidad, metabolismo, identificación ni significado clínico a una observación si no dispones del medio y los controles específicos que lo sustenten.
 
@@ -314,7 +315,7 @@ Redacta una interpretación breve y fundamentada:
 
 > Valora razonadamente si las tres técnicas y sus resultados permiten cumplir el objetivo. Relaciona la valoración con los registros de A, B y C y con el procedimiento seguido; indica una limitación relevante sin repetir datos ya registrados.
 
-[Escribe aquí]
+Las técnicas permiten comparar los distintos patrones de siembra, aunque los resultados fueron desiguales. En A se observó crecimiento, mientras que en B y C no lo hubo. Esto indica que el procedimiento permitió realizar las siembras, pero no obtener crecimiento  en todos los tubos. Como limitación, no se puede determinar la causa de la ausencia de crecimiento únicamente con estos resultados.
 
 ---
 
@@ -324,7 +325,7 @@ Redacta una interpretación breve y fundamentada:
 
 **1. Procedimiento — Integridad de la trayectoria.** Durante la picadura en el tubo B y la zona profunda del tubo C, ¿por qué se debe retirar el hilo exactamente por el mismo canal de entrada, sin perforar el vidrio del fondo ni realizar movimientos laterales?
 
-   [Respuesta]
+   Para evitar romper el vidrio del fondo, dañar le medio o alterar el canal de inoculación. Retirar el hilo por el mismo recorrido evita movimientos laterales que podrían deformar la siembra y dificultar la interpretación del crecimiento.
 
 **2. Interpretación.** Dado que los tubos A, B y C proceden de una misma colonia asignada, ¿cómo deberías interpretar una discrepancia evidente entre ellos (por ejemplo, ausencia total de crecimiento en la estría del tubo A frente a crecimiento abundante en la superficie inclinada del tubo C)?
 
