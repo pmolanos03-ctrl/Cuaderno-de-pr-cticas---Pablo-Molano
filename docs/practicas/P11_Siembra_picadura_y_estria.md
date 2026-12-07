@@ -28,14 +28,14 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 
 | Campo | Registro del alumnado |
 | --- | --- |
-| Nombre y apellidos | [Escribe aquí] |
-| Grupo / pareja de trabajo | [Escribe aquí] |
-| Fecha de realización | [dd/mm/aaaa] |
+| Nombre y apellidos | Pablo Molano Sánchez |
+| Grupo / pareja de trabajo | Grupo 2|
+| Fecha de realización | 18/11/2026 |
 | Fecha de lectura o revisión | [dd/mm/aaaa] |
-| Rol desempeñado | [Operador/a, observador/a, registrador/a u otro] |
+| Rol desempeñado |Operador |
 | Modalidad de trabajo | Ejecución real supervisada en el laboratorio docente |
-| Cultivo previo y colonia asignada | [Código trazable autorizado; no añadas datos sensibles] |
-| Códigos de los tubos A, B y C | [Escribe aquí, sin datos sensibles] |
+| Cultivo previo y colonia asignada | Escherichia coli |
+| Códigos de los tubos A, B y C | Tubos con medio de agar nutritivo.|
 
 ---
 
@@ -62,7 +62,7 @@ Al finalizar, el alumnado deberá ser capaz de:
 
 Completa antes de empezar:
 
-> Mi objetivo técnico en esta práctica es [escribe una acción observable y segura que quieras realizar o comprender].
+> Mi objetivo técnico en esta práctica es aprender y obtener la destreza suficiente en a la hora de realizar los tres tipos de siembra en medios sólidos en tubo.
 
 ---
 
@@ -90,11 +90,11 @@ Completa antes de empezar:
 
 | Verificación | Sí / No / No aplica | Observación o referencia |
 | --- | --- | --- |
-| La sesión se realiza de forma real y supervisada | [ ] | [Escribe aquí] |
-| Dispongo de los EPI requeridos y del puesto preparado | [ ] | [Escribe aquí] |
-| He identificado los tres tubos, sus medios y códigos de trazabilidad | [ ] | [Escribe aquí] |
-| He comprobado el cultivo previo, la colonia asignada y las etiquetas de los tres tubos | [ ] | [Escribe aquí] |
-| Conozco las indicaciones del [PNT-010](#pnt-010) y los contenedores de residuos | [ ] | [Escribe aquí] |
+| La sesión se realiza de forma real y supervisada | [Sí] | PNT-10 |
+| Dispongo de los EPI requeridos y del puesto preparado | [Sí] | PNT-10 |
+| He identificado los tres tubos, sus medios y códigos de trazabilidad | [Sí] | PNT-10 |
+| He comprobado el cultivo previo, la colonia asignada y las etiquetas de los tres tubos | [Sí] | PNT-10 |
+| Conozco las indicaciones del [PNT-010](#pnt-010) y los contenedores de residuos | [Sí] | PNT-10 |
 
 ---
 
@@ -111,7 +111,7 @@ Antes de realizar o revisar la actividad, responde:
 
 > ¿Qué diferencias esperas entre los tres patrones de siembra y qué información adicional necesitarías para interpretar los crecimientos con seguridad?
 
-[Escribe aquí. Relaciona la predicción con las tres trayectorias de siembra.]
+La picadura permite observar el crecimiento en profundidad, la estría en superficie y a picadura-estría en ambas zonas. Para interpretarlos necesitaría conocer el microorganismo, el medio y las condiciones de incubación.
 
 ---
 
@@ -195,7 +195,7 @@ En los tres procedimientos, mantén la manipulación aséptica y la apertura/cie
 
 > Indica la medida de seguridad que consideras más importante para esta actividad y explica brevemente por qué.
 
-[Escribe aquí]
+Considero la medida más importante la zona de trabajo donde se vaya a realizar la práctica. En este caso se realizará en el entorno de la llama para evitar contaminaciones externas.
 
 ---
 
@@ -207,13 +207,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Incluye la colonia asignada y tres tubos con medio sólido: A y C inclinados; B recto.] |
+| Instrumental | 1. Asa de siembra / 2. Tubos de ensayo con el medio / 3. Placas de petri / 4. Tapones para tubo / 5. Gradilla |
+| Equipos | 1. Mechero Bunsen. |
+| Reactivos/materiales | Colonia de Escherichia coli y tres tubos con medio sólido: A y C inclinados; B recto. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| No aplica | No aplica. |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -223,9 +223,9 @@ Registra los datos observados en la ejecución real de los tubos A, B y C. Escri
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe A: estría superficial; B: crecimiento en la trayectoria recta; C: picadura y superficie estriada por separado. Indica controles y limitaciones.] |
+| Cálculos (si procede) | No se han realizado cálculos en esta práctica. |
+| Configuración de equipos (si procede) | Únicamente se utiliza el mechero Bunsen. |
+| Características del producto o resultado final | Solo creció en el tubo A, en el cual se realizó una técnica de siembra en estría en un medio inclinado. |
 
 ## 10. Evidencias visuales
 
