@@ -109,13 +109,13 @@ El protocolo docente adjunto (Práctica 3) propone 125 mL como volumen aproximad
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Equipo de trabajo, si procede:** [Indica los nombres o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real supervisada en el laboratorio de Microbiología; describe cualquier fase que no hayas realizado personalmente]
-- **Nombre o código del medio preparado:** [Completa]
+- **Nombre y apellidos:** Pablo Molano Sánchez
+- **Fecha real de realización:** 14/10/2026
+- **Grupo:** 2º LCB
+- **Equipo de trabajo, si procede:** Equipo: Pablo Molano Sánchez y Diana Casas Canchado
+- **Rol o tarea principal que realizaste:** Llenado de placas con medio sólido y preparación del agar.
+- **Modalidad realmente realizada:** Ejecución real realizada en el laboratorio de microbiología.
+- **Nombre o código del medio preparado:** Agar nutritivo.
 - **Volumen previsto:** `125 mL` de Agar nutritivo; el protocolo docente estima unas seis placas. Registra el volumen y número realmente obtenidos, si procede.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
@@ -126,13 +126,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Vidrio de reloj, espátula, probeta, varilla y material de dispensación realmente utilizado] |
-| Equipos | [Balanza, placa calefactora/agitación, autoclave y zona autorizada realmente utilizados; «No aplica» si procede] |
-| Reactivos/materiales | [Agar nutritivo en polvo, agua destilada previamente calentada, recipiente autoclavable, seis placas estériles, etiquetas y EPI realmente utilizados] |
+| Instrumental | Vidrio de reloj, espátula, probeta, varilla y botes con tapón para la dispensación del medio en placa. |
+| Equipos | Balanza, placa calefactora/agitación, autoclave y zona aséptica junto a mechero Bunsen |
+| Reactivos/materiales | [Agar nutritivo en polvo, agua destilada previamente calentada, recipiente autoclavable, seis placas estériles, etiquetas, bata y guantes. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| 1. Papel de filtro | Asimilable a urbano|
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -142,9 +142,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Transcribe la dosificación del fabricante (g/L) y calcula: g/L × 0,125 L = g de polvo. Anota fuente, operación y masa; registra por separado el agua indicada, sin inventar la dosis.] |
-| Configuración de equipos (si procede) | [Identifica balanza, calentamiento/agitación y autoclave; anota solo parámetros reales y el ciclo autorizado. No uses valores del protocolo adjunto sin confirmación local.] |
-| Características del producto o resultado final | [Describe volumen preparado (objetivo: 125 mL), placas obtenidas (referencia: unas seis), aspecto, gelificación, identificación, origen de datos y controles pendientes.] |
+| Cálculos (si procede) | 23 g/L x 0,125 L= 2,88 g |
+| Configuración de equipos (si procede) | No procede la centrifugación. Se utiliza microondas para calentar el agua, balanza portátil y autoclave con valores de 121ª C a 15 minutos.  |
+| Características del producto o resultado final | Con un volumen de 125 mL se han obtenido 5 placas completas. El agar parece estable después de dejarlo solidificar y es estéril gracias a la zona aséptica del pechero Bunsen. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
