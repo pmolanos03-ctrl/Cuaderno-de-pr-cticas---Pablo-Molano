@@ -121,13 +121,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | 1. Asa de siembra / 2. Gradilla / 3. Tubos de ensayo. |
+| Equipos | 1. Mechero Bunsen / 2. Vórtex. |
+| Reactivos/materiales | Tubos con medio líquido inoculados con Escherichia Coli. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
+| No aplica | No aplica |
 
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -137,9 +137,9 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
+| Cálculos (si procede) | No se ha realizado ningún cálculo. |
+| Configuración de equipos (si procede) | No se ha procedido a centrifugación. Se ha utilizado el vórtex para homogeneizar el medio líquido y el mechero ara trabajar en el entorno de la llama. |
+| Características del producto o resultado final | Se observan cepas como resultado de la siembra.|
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -149,43 +149,43 @@ Registra los datos de tu ejecución real y su relación trazable con P08. Escrib
 
 ![Preparación segura](../assets/P10/preparacion_segura_01.jpg)
 
-- **Pie de foto:** [Qué se observa: EPI, puesto desinfectado, placa etiquetada o material dispuesto]
-- **Control de seguridad o trazabilidad que demuestra:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
+- **Pie de foto:** Se observan los materiales que se utilizarán para realizar la siembra.
+- **Control de seguridad o trazabilidad que demuestra:** Trabajo en el entorno de la llama para asegurar una siembra en zona aséptica.
+- **Autoría:** Compartida con pareja.
 
 ### Imagen 2 — Patrón de siembra
 
 ![Patrón de siembra](../assets/P10/patron_de_siembra_o_demostracion_02.jpg)
 
-- **Pie de foto:** [Qué se observa durante la estría]
-- **Decisión técnica asociada:** [Completa]
-- **Origen de la imagen:** [Ejecución propia supervisada; indica quién la tomó]
+- **Pie de foto:** Se abre la placa parcialmente para evitar la contaminación y realizar el movimiento de zigzag con el asa de siembra esterilizada con el mechero anteriormente.
+- **Decisión técnica asociada:** 
+- **Origen de la imagen:** Ejecución propia supervisada; La foto la tomó Diana
 
 ### Imagen 3 — Lectura macroscópica
 
 ![Lectura macroscópica](../assets/P10/lectura_macroscopica_o_resultado_docente_03.jpg)
 
-- **Pie de foto:** [Patrón, aspecto general o resultado que se interpreta]
-- **Relación con el resultado principal:** [Explica cómo la evidencia respalda o limita la conclusión]
-- **Autoría y origen:** [Completa]
+- **Pie de foto:** Se observa poco crecimiento en la placa debido a que en el medio líquido no había crecimiento de Escherichia coli.
+- **Relación con el resultado principal:** Al haber poco crecimiento en el medio líquido no ha habido mucho crecimiento en la placa.
+- **Autoría y origen:** Propia
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora, decisión de parada o escalado | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias.| No | No | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta la calidad de la técnica y el patrón de crecimiento observado. Explica qué controles apoyan la lectura, qué incidencia podría explicar un resultado no esperado y por qué una descripción macroscópica no permite identificar de forma definitiva un microorganismo ni declarar pureza sin controles posteriores.
 
-[Escribe aquí tu interpretación técnica.]
+Se observó un crecimiento escaso, con solo o dos colonias de Escherichia coli. Esto podría deberse a una cantidad insuficiente inóculo durante la siembra. Los controles de esterilidad permiten descartar contaminaciones. Aunque se pueden observar características como el color y la forma de las colonias, estas no permiten identificar definitivamente el microorganismo ni confirmar la pureza del cultivo sin pruebas adicionales.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora si alcanzaste el objetivo de realizar una siembra en estría simple o continua de forma segura. Relaciona razonadamente el objetivo con el procedimiento y el resultado registrado; identifica cualquier limitación o resultado pendiente.
 
-[Escribe aquí tu conclusión.]
+Se alcanzó parcialmente el objetivo, ya que se realizó la siembra por estría siguiendo las medidas de seguridad y asepsia. Sin embargo, el crecimiento fue escaso, observándose únicamente una o dos colonias de Escherichia coli. Eso limita la valoración de aislamiento, por lo que sería necesario repetir la práctica o comprobar el resultado mediante nuevas observaciones.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -193,36 +193,36 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 **1. Procedimiento.** ¿Por qué es crítico el tiempo de enfriamiento del asa de siembra tras esterilizarla a la llama, y cómo te aseguraste de hacerlo correctamente sin comprometer la zona de esterilidad?
 
-[Respuesta del alumnado]
+Es importante dejar enfriar el asa para evitar que el calor destruya los microorganismos del inóculo. Se debe esperar unos segundos sin tocar ninguna superficie y mantenerla dentro de la zona de trabajo estéril. Así se evita contaminar el material y se garantiza una siembra correcta.
 
 **2. Interpretación.** Si aparecen colonias con morfologías claramente distintas a lo largo de las estrías, ¿qué evidencia visual te ayudaría a discernir si el cultivo líquido original era mixto o si hubo una contaminación ambiental durante la apertura de la placa?
 
-[Respuesta del alumnado]
+Observaría si las colonias diferentes siguen el recorrido de las estrías o aparecen aisladas en zonas alejadas de la siembra. Si siguen las estrías o aparecen aisladas en zonas alejadas de la siembra. Si siguen las estrías, podría indicar que el cultivo original era mixto; si aparecen dispersas y sin relación con ellas, podría tratarse de una contaminación ambiental durante la apertura de la placa. Sin embargo, sería necesario realizar pruebas posteriores para confirmarlo.
 
 **3. Conclusiones.** Basándote en la presencia, cantidad y separación de las colonias aisladas, ¿qué puedes concluir de forma definitiva sobre la viabilidad y la concentración del cultivo líquido de partida?
 
-[Respuesta del alumnado]
+La presencia de una o dos colonias indica que había microorganismos viables en el cultivo, pero el crecimiento escaso no permite determinar su concentración exacta. Para conocerla sería realizar diluciones seriadas y recuento de colonias.
 
 **4. Aprendizaje y transferencia.** Si tuvieras que redactar el Procedimiento Normalizado de Trabajo (PNT) para enseñar esta siembra continua a un técnico recién contratado, ¿qué «vicio» procedimental o error de postura destacarías como el más urgente de prevenir desde el primer intento?
 
-[Respuesta del alumnado]
+Destacaría evitar tocar con el asa superficies no estériles y trabajar fuera de la zona de seguridad. Es fundamental mantener una postura cómoda, controlar los movimientos y respetar la técnica aséptica para evitar contaminaciones y garantizar la fiabilidad de la siembra.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P10` |
-| Fecha de ejecución / lectura | [Completa] |
+| Fecha de ejecución / lectura | 4/11/2026 |
 | UD / RA / CE | `UD3 / RA04 / CE04.a–CE04.e` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen del material o evidencia | [Completa] |
-| Placa, medio y referencia autorizada | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias, medidas y escalado | [Resume o enlaza al apartado 11] |
-| Ruta de residuos y estado final de la placa | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Pareja: Pablo Molano Sánchez y Diana Casas Canchado. |
+| Modalidad y origen del material o evidencia | Real autirizada |
+| Placa, medio y referencia autorizada | Placa de petri con medio sólido de agar nutritivo comercial. |
+| Controles | Práctica realizada en entrono aséptico de la llama para evitar contaminaciones y evitar tocar con el asa los bordes de la placa. |
+| Resultado | No se hace ningún cálculo y se utiliza vórtex para homogeneizar la muestra. |
+| Interpretación | Se alcanza parcialmente el objetivo, ya que se realiza una buena técnica de siembra pero no hay un crecimiento abundante. |
+| Incidencias, medidas y escalado | No se detectaron incidencias. |
+| Ruta de residuos y estado final de la placa | No aplica |
+| Estado de entrega | Entregado |
 
 ## 16. Fuentes técnicas y documentales
 
