@@ -207,7 +207,7 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | 1. Asa de siembra / 2. Tubos de ensayo con el medio / 3. Placas de petri / 4. Tapones para tubo / 5. Gradilla |
+| Instrumental | 1. Asa de siembra / 2. Tubos de ensayo con el medio / 3. Placas de petri / 4. Tapones para tubo / 5. Gradilla / 6. Asa en hilo. |
 | Equipos | 1. Mechero Bunsen. |
 | Reactivos/materiales | Colonia de Escherichia coli y tres tubos con medio sólido: A y C inclinados; B recto. |
 
@@ -237,32 +237,36 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 **Evidencia:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/88035605-0bf6-4b2b-b5c1-162ade15a414" />
 <br>
-**Pie de foto técnico:** [Describe el cultivo y señala la colonia seleccionada.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Cultivo de Escherichia coli obtenida de siembras anteriores en placa de petri.<br>
+**Autoría y procedencia:** Compartida con el grupo.
 
 ### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada de la realización de la estría en el agar inclinado.]<br>
-**Pie de foto técnico:** [Describe la trayectoria realizada sobre la superficie.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Evidencia:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/5d33e0c7-905c-42ec-bbcf-337f686a8174" />
+<br>
+**Pie de foto técnico:** Se realiza movimiento en zigzag sobre la superficie del gel.<br>
+**Autoría y procedencia:** Compartida con el grupo
 
 ### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada de la realización de la picadura en el medio sólido recto.]<br>
-**Pie de foto técnico:** [Describe la trayectoria de entrada y retirada del hilo.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Evidencia:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/9be1c277-124b-4291-a91d-39ef9ea73269" />
+<br>
+**Pie de foto técnico:** Se introduce el asa en hilo sin llegar hasta el fondo y evitando tocar las paredes del tubo.<br>
+**Autoría y procedencia:** Compartida con el grupo.
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada de la técnica combinada en el agar inclinado.]<br>
+**Evidencia:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/863b409b-287e-4651-ab3e-c74c8210fbe6" />
+<br>
 **Pie de foto técnico:** [Describe por separado la picadura y la estría superficial.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Autoría y procedencia:** Compartida con el grupo
 
 ### Imagen 5 — Resultado tras incubación de la siembra en estría (tubo A)
 
-**Evidencia:** [Inserta aquí la fotografía autorizada del tubo A tras la incubación indicada.]<br>
+**Evidencia:** <img width="1500" height="2000" alt="image" src="https://github.com/user-attachments/assets/7c81f44d-24ca-41c3-806f-0e537ceabe8b" />
+<br>
 **Pie de foto técnico:** [Describe el crecimiento observado en la superficie inclinada o indica que no se observa.]<br>
-**Qué demuestra y qué no permite concluir:** [Escribe aquí]
+**Qué demuestra y qué no permite concluir:** Compartida con el grupo.
 
 ### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
 
