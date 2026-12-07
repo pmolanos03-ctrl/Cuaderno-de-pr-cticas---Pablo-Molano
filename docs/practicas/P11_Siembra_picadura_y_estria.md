@@ -348,13 +348,13 @@ Las técnicas permiten comparar los distintos patrones de siembra, aunque los re
 | Elemento | Registro |
 | --- | --- |
 | Código de práctica | P11 |
-| Fecha de entrega | [dd/mm/aaaa] |
+| Fecha de entrega | 18/11/2026|
 | Enlace o ubicación de las evidencias | [Escribe aquí] |
 | Modalidad declarada | Ejecución real supervisada |
 | Procedimiento técnico consultado | [PNT-010. Manipulación aséptica en bacteriología, v1.2](#pnt-010) |
-| Control o referencia utilizada | [Escribe aquí] |
-| Ruta de residuos o cierre de actividad | [Escribe aquí] |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
+| Control o referencia utilizada | Protocolos tomados del PNT-10 |
+| Ruta de residuos o cierre de actividad | No aplica |
+| Autoevaluación | Entregado |
 
 ---
 
