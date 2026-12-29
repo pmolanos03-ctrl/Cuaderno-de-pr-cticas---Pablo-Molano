@@ -218,19 +218,19 @@ Responde de forma razonada a las cuatro preguntas.
 
 **1. Procedimiento:** ¿Por qué la placa RODAC debe llenarse hasta formar una superficie convexa y por qué se presiona levemente, sin deslizarla, durante la toma?
 
-[Respuesta del alumnado]
+La placa RODAC debe llenarse hasta formar una superficie convexa para que el agar sobresalga ligeramente y entre en contacto con toda la superficie que se desea analizar. Se presiona levemente y sin deslizarla para recoger los microorganismos presentes sin dañar el agar ni extender la contaminación a otras zonas.
 
 **2. Interpretación:** ¿Qué significa la expresión «mesófilos aerobios»? Relaciónala con el medio y la temperatura de incubación utilizados.
 
-[Respuesta del alumnado]
+Los mesófilos aerobios son microorganismos que crecen a temperaturas moderadas y necesitan oxígeno para desarrollarse. El medio de cultivo utilizado proporciona los nutrientes necesarios para su crecimiento, mientras que la temperatura de incubación favorece el desarrollo de este tipo de microorganismos.
 
 **3. Conclusiones:** ¿Por qué un recuento inferior al valor de referencia no demuestra que la superficie esté libre de microorganismos?
 
-[Respuesta del alumnado]
+Un recuento inferior al valor de referencia no demuestra que la superficie esté libre de microorganismos, ya que pueden existir microorganismos que no crezcan en las condiciones utilizadas o que no hayan sido recogidos durante el muestreo. Por tanto, el resultado solo refleja los microorganismos detectados mediante ese procedimiento.
 
 **4. Aprendizaje y transferencia:** ¿En qué zonas de un hospital sería útil realizar estudios de superficies y qué decisiones podrían tomarse a partir de sus resultados?
 
-[Respuesta del alumnado]
+Sería útil realizar estudios de superficies en quirófanos, habitaciones de pacientes, consultas, laboratorios y zonas de preparación de material sanitario. Los resultados permitirían evaluar la eficacia de la limpieza y desinfección, detectar posibles zonas problemáticas y establecer medidas correctoras cuando fuera necesario.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
