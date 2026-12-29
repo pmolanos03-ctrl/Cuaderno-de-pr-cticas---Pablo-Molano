@@ -146,9 +146,9 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Para cada placa: colonias contadas (UFC/placa), operación UFC/placa ÷ 25 cm² y resultado en UFC/cm²] |
-| Configuración de equipos (si procede) | [Autoclave: condiciones de esterilización indicadas. Estufa: temperatura de incubación y tiempo de cada lectura] |
-| Características del producto o resultado final | [Para cada placa: superficie y momento de la toma, lectura a las 24 h y, si procede, a las 48 h, aspecto de las colonias, resultado en UFC/placa y UFC/cm², valor de referencia aplicado y si queda por debajo o por encima] |
+| Cálculos (si procede) | 174 UFC/placa Cálculo: 174 ÷ 25 = 6,96 UFC/cm². |
+| Configuración de equipos (si procede) | Estufa de incubación a temperatura ambiente para el crecimiento. |
+| Características del producto o resultado final | UFC/placa de 174 aproximadamente. Contadas mediante marcador negro. Recuento realizado a las 24 horas, no ha sido posible hacerlo a las 48 horas. Resultado final de 6,96 UFC/cm². |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
