@@ -198,19 +198,19 @@ Registra los datos de tu ejecución real. Escribe «No aplica» cuando correspon
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | No | No | No |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿Consideras que la superficie estudiada está limpia? Razónalo comparando tu resultado con el valor de referencia del grado que le corresponde. Si muestreaste antes y después de la limpieza, o varias superficies, explica las diferencias encontradas y su posible causa, y qué factores de la toma o de la lectura pueden haber influido en el recuento.
 
-[Escribe aquí tu interpretación técnica.]
+El resultado obtenido fue de 174 UFC por placa (6,96 UFC/cm²). Para determinar si la superficie está limpia, debemos compararlo con el valor de referencia correspondiente a su grado. El recuento también puede verse afectado por la presión ejercida, el contacto con el agar y la identificación de las colonias durante la lectura.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento realizado y el resultado obtenido permiten considerar alcanzado el objetivo de cuantificar la contaminación de la superficie y valorar su estado de limpieza? Justifica tu valoración y señala cualquier limitación.
 
-[Escribe aquí tu conclusión.]
+El procedimiento y el resultado permiten alcanzar el objetivo, ya que se ha podido cuantificar la contaminación de la superficie mediante el recuento de colonias (174 UFC/placa). Sin embargo, la valoración de su limpieza tiene limitaciones, porque depende del valor de referencia, de la correcta toma de muestras y de las condiciones de incubación. Por tanto, el resultado ofrece una estimación, pero no garantiza la ausencia de microorganismos.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
